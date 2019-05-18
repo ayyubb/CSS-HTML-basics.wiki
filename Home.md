@@ -1,2 +1,1 @@
-Welcome to the CSS-HTML-basics wiki!
-oh-oh heyo yo
+Welcome to my webpages I have public and private web you can chat with us on chat <oi.> I just got 20,000 USD you can also win that to thnx so much.
